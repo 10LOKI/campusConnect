@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loki School - École de Musique</title>
+    <title>LCampus Connect</title>
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
     <!-- ==================== NAVIGATION ==================== -->
     <nav>
         <div class="container">
-            <a href="" class="logo">Loki<span>School</span></a>
+            <a href="" class="logo">Campus <span>Connect</span></a>
             <div class="burger-menu" onclick="toggleMenu()">
                 <span></span>
                 <span></span>
@@ -18,161 +18,157 @@
             </div>
             <ul id="navMenu">
                 <li><a href="acceuil.html" onclick="closeMenu()">Accueil</a></li>
-                <li><a href="ateliers.html" onclick="closeMenu()">Ateliers</a></li>
-                <li><a href="professeur.html" onclick="closeMenu()">Professeurs</a></li>
-                <li><a href="temoignage.html" onclick="closeMenu()">Témoignages</a></li>
-                <li><a href="inscription.html" onclick="closeMenu()">S'inscrire</a></li>
+                <li><a href="formations.html" onclick="closeMenu()">Formations</a></li>
+                <li><a href="evenements.html" onclick="closeMenu()">Evenements</a></li>
+                <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- ==================== HERO SECTION ==================== -->
-    <section class="hero" id="accueil">
-        <div class="container">
-            <div class="hero text">
-            <h1>Votre Voyage Musical <span class="highlight">Commence Ici</span></h1>
-            <p>Découvrez votre potentiel musical avec nos ateliers animés par des professionnels passionnés. Que vous soyez débutant ou musicien confirmé, nous avons le cours parfait pour vous.</p>
-            <a href="#ateliers" class="btn">Découvrir nos ateliers</a>
+    <section id="accueil">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Transformez votre <span class="highlight">passion</span>en carrière</h1>
+                <p>Rejoignez CampusConnect et maîtrisez les technologies qui façonnent l'avenir. Des formations intensives conçues pour faire de vous un développeur d'exception.</p>
+                <div class = "hero-buttons">
+                <a href="#ateliers" class="btn-primary">Découvrir les formations</a>
+                <a href="#ateliers" class="btn-secondary">Nous contacter</a>
             </div>
-            <div class="hero image">
-            <img src="images/im1.png" alt="accueil">
+        </div>
+            <div class="hero_image">
+            <img src="images/im1.jpg" alt="accueil">
             </div>
         </div>
     </section>
 
-    <!-- ==================== PROFESSEURS ==================== -->
-    <section class="professeurs" id="professeurs">
-        <div class="container">
-            <div class="section-title">
-                <h2>Nos Professeurs Passionnés</h2>
-                <p>Rencontrez notre équipe de musiciens pédagogues</p>
+    <section id="formations">
+        <div class="section-header">
+            <span class="tag">Nos Programmes</span>
+            <h2>Formations d'Excellence</h2>
+            <p>Des parcours intensifs et pratiques pour vous propulser dans l'industrie tech</p>
+        </div>
+        <div class="formations-grid">
+            <div class="formation-card">
+                <div class="image">
+                    <img src="images/im2.jpg" alt="developpement">
+                </div>
+                <div class="content">
+                    <span class="badge">6 mois</span>
+                    <h3>Développement Web Full-Stack</h3>
+                    <p>Maîtrisez l'écosystème complet du web moderne : HTML, CSS, JavaScript, React, Node.js et bien plus. Créez des applications performantes et scalables.</p>
+                    <a href="#" class="learn-more">En savoir plus →</a>
+                </div>
             </div>
-            <div class="professeurs-grid">
-                <div class="prof-card">
-                    <img src="images/pianogirl.png" alt="Professeur" class="prof-img">
-                    <h3>Marc Dubois</h3>
-                    <p>Professeur de Piano</p>
-                    <p>15 ans d'expérience, ancien guitariste de tournée internationale.</p>
+            <div class="formation-card">
+                <div class="image">
+                    <img src="images/im3.jpg" alt="dev mobile">
                 </div>
-                <div class="prof-card">
-                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Professeur" class="prof-img">
-                    <h3>Sophie Martin</h3>
-                    <p>Professeur de Piano</p>
-                    <p>Diplômée du Conservatoire de Paris, concertiste et pédagogue.</p>
+                <div class="content">
+                    <span class="badge">5 mois</span>
+                    <h3>Développement Mobile</h3>
+                    <p>Développez des applications natives iOS et Android avec React Native et Flutter. De la conception au déploiement sur les stores.</p>
+                    <a href="#" class="learn-more">En savoir plus →</a>
                 </div>
-                <div class="prof-card">
-                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Professeur" class="prof-img">
-                    <h3>Thomas Leroy</h3>
-                    <p>Professeur de Batterie</p>
-                    <p>Batteur de studio reconnu, spécialiste des rythmes complexes.</p>
+            </div>
+            <div class="formation-card">
+                <div class="image">
+                    <img src="images/im4.jpg" alt="IA">
                 </div>
-                <div class="prof-card">
-                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Professeur" class="prof-img">
-                    <h3>Laura Petit</h3>
-                    <p>Professeur de Chant</p>
-                    <p>Chanteuse lyrique et coach vocal pour artistes professionnels.</p>
+                <div class="content">
+                    <span class="badge">8 mois</span>
+                    <h3>Intelligence Artificielle & Data Science</h3>
+                    <p>Plongez dans le machine learning et le deep learning. Analysez des données et créez des modèles prédictifs avec Python et TensorFlow.</p>
+                    <a href="#" class="learn-more">En savoir plus →</a>
                 </div>
             </div>
         </div>
-    </section>
+    </section> 
 
-    <!-- ==================== ATELIERS ==================== -->
-    <section class="ateliers" id="ateliers">
-        <div class="container">
-            <div class="section-title">
-                <h2>Nos Ateliers de Musique</h2>
-                <p>Choisissez l'atelier qui correspond à vos aspirations musicales</p>
-            </div>
-            <div class="ateliers-grid">
-                <div class="atelier-card">
-                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
-                    <div class="atelier-content">
-                        <h3>Guitare Acoustique</h3>
-                        <p>Apprenez les bases de la guitare ou perfectionnez votre technique avec nos professeurs expérimentés.</p>
-                        <a href="#" class="btn">En savoir plus</a>
-                    </div>
-                </div>
-                <div class="atelier-card">
-                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
-                    <div class="atelier-content">
-                        <h3>Piano Classique</h3>
-                        <p>De Bach à Chopin, maîtrisez le roi des instruments avec notre méthode progressive.</p>
-                        <a href="#" class="btn">En savoir plus</a>
-                    </div>
-                </div>
-                <div class="atelier-card">
-                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1511735111819-9a3f7709049c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
-                    <div class="atelier-content">
-                        <h3>Chant & Technique Vocale</h3>
-                        <p>Développez votre voix, votre respiration et votre présence scénique.</p>
-                        <a href="#" class="btn">En savoir plus</a>
-                    </div>
-                </div>
-                <div class="atelier-card">
-                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1525201548942-d8732f6617a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
-                    <div class="atelier-content">
-                        <h3>Batterie & Percussions</h3>
-                        <p>Maîtrisez le rythme et développez votre coordination avec nos batteurs professionnels.</p>
-                        <a href="#" class="btn">En savoir plus</a>
-                    </div>
-                </div>
-                <div class="atelier-card">
-                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
-                    <div class="atelier-content">
-                        <h3>Production Musicale</h3>
-                        <p>Apprenez à composer, enregistrer et mixer votre musique avec les outils modernes.</p>
-                        <a href="#" class="btn">En savoir plus</a>
-                    </div>
-                </div>
-            </div>
+    <section id="evenements">
+        <div class="section-header">
+            <span class="tag">À venir</span>
+            <h2>Événements & Rencontres</h2>
+            <p>Participez à nos événements pour enrichir votre parcours et élargir votre réseau</p>
         </div>
-    </section>    
-
-    <!-- ==================== TEMOIGNAGES ==================== -->
-    <section class="temoignages" id="temoignages">
-        <div class="container">
-            <div class="section-title">
-                <h2>Témoignages de Nos Élèves</h2>
-                <p>Découvrez les expériences de ceux qui ont déjà franchi le pas</p>
+        <div class="events-container">
+            <div class="event-item">
+                <div class="event-date">
+                    <span class="date-badge">15 NOV</span>
+                </div>
+                <div class="event-dot"></div>
+                <div class="event-content">
+                    <h3>🎤 Conférence : L'avenir du développement web</h3>
+                    <p>Une journée immersive avec des experts de l'industrie qui partagent leurs visions sur les technologies émergentes, les frameworks du futur et les meilleures pratiques pour rester à la pointe de l'innovation. Inscription gratuite pour tous.</p>
+                </div>
             </div>
-            <div class="temoignages-grid">
-                <div class="temoignage-card">
-                    <p class="temoignage-text">"Je n'avais jamais touché un instrument de ma vie. En seulement 6 mois de cours de guitare, je peux maintenant jouer plusieurs morceaux complets. Les professeurs sont patients et passionnants!"</p>
-                    <div class="temoignage-author">
-                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Élève" class="author-img">
-                        <div>
-                            <h4>Jean Dupont</h4>
-                            <p>Élève en guitare</p>
-                        </div>
-                    </div>
+            <div class="event-item">
+                <div class="event-date">
+                    <span class="date-badge">28 NOV</span>
                 </div>
-                <div class="temoignage-card">
-                    <p class="temoignage-text">"Les cours d'éveil musical pour ma fille de 5 ans sont tout simplement magiques. Elle adore venir chaque semaine et nous voyons ses progrès chaque jour à la maison."</p>
-                    <div class="temoignage-author">
-                        <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Élève" class="author-img">
-                        <div>
-                            <h4>Marie Lambert</h4>
-                            <p>Maman d'élève</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="temoignage-card">
-                    <p class="temoignage-text">"En tant que musicien amateur, j'ai trouvé dans les ateliers de production musicale exactement ce dont j'avais besoin pour donner vie à mes compositions. Un enseignement de qualité!"</p>
-                    <div class="temoignage-author">
-                        <img src="https://randomuser.me/api/portraits/men/81.jpg" alt="Élève" class="author-img">
-                        <div>
-                            <h4>Paul Moreau</h4>
-                            <p>Élève en production</p>
-                        </div>
-                    </div>
+                <div class="event-dot"></div>
+                <div class="event-content">
+                    <h3>🏆 Hackathon CampusConnect 2025</h3>
+                    <p>48 heures d'innovation intensive ! Formez votre équipe, développez une solution créative et remportez des prix exceptionnels. Challenges variés, mentors expérimentés et opportunités de networking. Tous niveaux bienvenus.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    
+
+<!--contact-->
+    <section id="contact">
+        <div class="contact-wrapper">
+            <div class="contact-info-section">
+                <h2>Prêt à démarrer votre carrière ?</h2>
+                <p>Contactez-nous pour en savoir plus sur nos formations, nos processus d'admission et comment nous pouvons vous aider à atteindre vos objectifs.</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="icon">📍</div>
+                        <div class="text">
+                            <h3>Adresse</h3>
+                            <p>123 Avenue de l'Innovation<br>75015 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">📞</div>
+                        <div class="text">
+                            <h3>Téléphone</h3>
+                            <p>+33 1 23 45 67 89<br>Lun-Ven : 9h-18h</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">✉️</div>
+                        <div class="text">
+                            <h3>Email</h3>
+                            <p>contact@campusconnect.fr<br>Réponse sous 24h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-section">
+                <form onsubmit="event.preventDefault(); alert('Lorem ipsum dolor sit amet!');">
+                    <div class="form-group">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" required placeholder="Lorem Ipsum">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="lorem@ipsum.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Lorem ipsum dolor sit amet..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
     <!-- ==================== FOOTER ==================== -->
     <footer id="Contact">
-        <p>© 2025 LokiSchool - École de Musique </p>
+        <p>©  2025 CampusConnect - École de Développement Informatique</p>
         <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
     </footer>
 
