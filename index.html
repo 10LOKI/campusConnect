@@ -3,83 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
     <title>Loki School - École de Musique</title>
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
     <!-- ==================== NAVIGATION ==================== -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-            <img src="logo.svg" alt="" />
-            Loki<span>School</span></div>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="ateliers.html">Ateliers</a></li>
-                    <li><a href="professeur.html">Professeurs</a></li>
-                    <li><a href="temoignage.html">Témoignages</a></li>
-                    <li><a href="inscription.html" class="btn">S'inscrire</a></li>
-                </ul>
-            </nav>
+    <nav>
+        <div class="container">
+            <a href="" class="logo">Loki<span>School</span></a>
+            <div class="burger-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+                <li><a href="acceuil.html" onclick="closeMenu()">Accueil</a></li>
+                <li><a href="ateliers.html" onclick="closeMenu()">Ateliers</a></li>
+                <li><a href="professeur.html" onclick="closeMenu()">Professeurs</a></li>
+                <li><a href="temoignage.html" onclick="closeMenu()">Témoignages</a></li>
+                <li><a href="inscription.html" onclick="closeMenu()">S'inscrire</a></li>
+            </ul>
         </div>
-    </header>
+    </nav>
 
     <!-- ==================== HERO SECTION ==================== -->
     <section class="hero" id="accueil">
         <div class="container">
-            <h1>Votre Voyage Musical Commence Ici</h1>
+            <div class="hero text">
+            <h1>Votre Voyage Musical <span class="highlight">Commence Ici</span></h1>
             <p>Découvrez votre potentiel musical avec nos ateliers animés par des professionnels passionnés. Que vous soyez débutant ou musicien confirmé, nous avons le cours parfait pour vous.</p>
             <a href="#ateliers" class="btn">Découvrir nos ateliers</a>
+            </div>
+            <div class="hero image">
+            <img src="images/im1.png" alt="accueil">
+            </div>
         </div>
     </section>
 
-    <!-- ==================== CONTACT ==================== -->
-    <section id="contact">
-        <div class="contact-wrapper">
-            <div class="contact-info-section">
-                <h2>Prêt à démarrer votre aventure ?</h2>
-                <p>Contactez-nous pour en savoir plus sur nos formations, nos processus d'admission et comment nous pouvons vous aider à atteindre vos objectifs.</p>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <div class="icon">📍</div>
-                        <div class="text">
-                            <h3>Adresse </h3>
-                            <p>Lorem ipsum dolor<br>75015 Paris, France</p>
-                        </div>
+    <!-- ==================== PROFESSEURS ==================== -->
+    <section class="professeurs" id="professeurs">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Professeurs Passionnés</h2>
+                <p>Rencontrez notre équipe de musiciens pédagogues</p>
+            </div>
+            <div class="professeurs-grid">
+                <div class="prof-card">
+                    <img src="images/pianogirl.png" alt="Professeur" class="prof-img">
+                    <h3>Marc Dubois</h3>
+                    <p>Professeur de Piano</p>
+                    <p>15 ans d'expérience, ancien guitariste de tournée internationale.</p>
+                </div>
+                <div class="prof-card">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Professeur" class="prof-img">
+                    <h3>Sophie Martin</h3>
+                    <p>Professeur de Piano</p>
+                    <p>Diplômée du Conservatoire de Paris, concertiste et pédagogue.</p>
+                </div>
+                <div class="prof-card">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Professeur" class="prof-img">
+                    <h3>Thomas Leroy</h3>
+                    <p>Professeur de Batterie</p>
+                    <p>Batteur de studio reconnu, spécialiste des rythmes complexes.</p>
+                </div>
+                <div class="prof-card">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Professeur" class="prof-img">
+                    <h3>Laura Petit</h3>
+                    <p>Professeur de Chant</p>
+                    <p>Chanteuse lyrique et coach vocal pour artistes professionnels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ATELIERS ==================== -->
+    <section class="ateliers" id="ateliers">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Ateliers de Musique</h2>
+                <p>Choisissez l'atelier qui correspond à vos aspirations musicales</p>
+            </div>
+            <div class="ateliers-grid">
+                <div class="atelier-card">
+                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                    <div class="atelier-content">
+                        <h3>Guitare Acoustique</h3>
+                        <p>Apprenez les bases de la guitare ou perfectionnez votre technique avec nos professeurs expérimentés.</p>
+                        <a href="#" class="btn">En savoir plus</a>
                     </div>
-                    <div class="info-card">
-                        <div class="icon">📞</div>
-                        <div class="text">
-                            <h3>Numero de telephone</h3>
-                            <p>+00 0 00 00 00 00<br>Lorem ipsum</p>
-                        </div>
+                </div>
+                <div class="atelier-card">
+                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                    <div class="atelier-content">
+                        <h3>Piano Classique</h3>
+                        <p>De Bach à Chopin, maîtrisez le roi des instruments avec notre méthode progressive.</p>
+                        <a href="#" class="btn">En savoir plus</a>
                     </div>
-                    <div class="info-card">
-                        <div class="icon">✉️</div>
-                        <div class="text">
-                            <h3>Adresse mail</h3>
-                            <p>lorem@ipsum.com<br>Lorem ipsum</p>
-                        </div>
+                </div>
+                <div class="atelier-card">
+                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1511735111819-9a3f7709049c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                    <div class="atelier-content">
+                        <h3>Chant & Technique Vocale</h3>
+                        <p>Développez votre voix, votre respiration et votre présence scénique.</p>
+                        <a href="#" class="btn">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="atelier-card">
+                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1525201548942-d8732f6617a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                    <div class="atelier-content">
+                        <h3>Batterie & Percussions</h3>
+                        <p>Maîtrisez le rythme et développez votre coordination avec nos batteurs professionnels.</p>
+                        <a href="#" class="btn">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="atelier-card">
+                    <div class="atelier-img" style="background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                    <div class="atelier-content">
+                        <h3>Production Musicale</h3>
+                        <p>Apprenez à composer, enregistrer et mixer votre musique avec les outils modernes.</p>
+                        <a href="#" class="btn">En savoir plus</a>
                     </div>
                 </div>
             </div>
-            <div class="contact-form-section">
-                <form onsubmit="event.preventDefault(); alert('Lorem ipsum dolor sit amet!');">
-                    <div class="form-group">
-                        <label for="nom">Lorem</label>
-                        <input type="text" id="nom" name="nom" required placeholder="Lorem Ipsum">
+        </div>
+    </section>    
+
+    <!-- ==================== TEMOIGNAGES ==================== -->
+    <section class="temoignages" id="temoignages">
+        <div class="container">
+            <div class="section-title">
+                <h2>Témoignages de Nos Élèves</h2>
+                <p>Découvrez les expériences de ceux qui ont déjà franchi le pas</p>
+            </div>
+            <div class="temoignages-grid">
+                <div class="temoignage-card">
+                    <p class="temoignage-text">"Je n'avais jamais touché un instrument de ma vie. En seulement 6 mois de cours de guitare, je peux maintenant jouer plusieurs morceaux complets. Les professeurs sont patients et passionnants!"</p>
+                    <div class="temoignage-author">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Élève" class="author-img">
+                        <div>
+                            <h4>Jean Dupont</h4>
+                            <p>Élève en guitare</p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="email">Ipsum</label>
-                        <input type="email" id="email" name="email" required placeholder="lorem@ipsum.com">
+                </div>
+                <div class="temoignage-card">
+                    <p class="temoignage-text">"Les cours d'éveil musical pour ma fille de 5 ans sont tout simplement magiques. Elle adore venir chaque semaine et nous voyons ses progrès chaque jour à la maison."</p>
+                    <div class="temoignage-author">
+                        <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Élève" class="author-img">
+                        <div>
+                            <h4>Marie Lambert</h4>
+                            <p>Maman d'élève</p>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="message">Dolor</label>
-                        <textarea id="message" name="message" required placeholder="Lorem ipsum dolor sit amet..."></textarea>
+                </div>
+                <div class="temoignage-card">
+                    <p class="temoignage-text">"En tant que musicien amateur, j'ai trouvé dans les ateliers de production musicale exactement ce dont j'avais besoin pour donner vie à mes compositions. Un enseignement de qualité!"</p>
+                    <div class="temoignage-author">
+                        <img src="https://randomuser.me/api/portraits/men/81.jpg" alt="Élève" class="author-img">
+                        <div>
+                            <h4>Paul Moreau</h4>
+                            <p>Élève en production</p>
+                        </div>
                     </div>
-                    <button type="submit" class="submit-btn">Lorem Ipsum</button>
-                </form>
+                </div>
             </div>
         </div>
     </section>
@@ -89,7 +175,8 @@
         <p>© 2025 LokiSchool - École de Musique </p>
         <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
     </footer>
-    <!-- ==================== burger menu  ==================== -->
+
+    <!-- ==================== BURGER MENU ==================== -->
     <script>
         function toggleMenu() {
             var navMenu = document.getElementById('navMenu');
