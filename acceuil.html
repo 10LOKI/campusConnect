@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LCampus Connect</title>
     <link rel="stylesheet" href="assets/style.css">
-    <title>Loki School - École de Musique</title>
 </head>
 <body>
     <!-- ==================== NAVIGATION ==================== -->
@@ -28,22 +28,38 @@
     <section id="accueil">
         <div class="hero-content">
             <div class="hero-text">
-                <h1>Transformez votre <span class="highlight">passion</span>en carrière</h1>
+                <h1>Transformez votre <span class="highlight">passion</span> en carrière</h1>
                 <p>Rejoignez CampusConnect et maîtrisez les technologies qui façonnent l'avenir. Des formations intensives conçues pour faire de vous un développeur d'exception.</p>
                 <div class = "hero-buttons">
                 <a href="#ateliers" class="btn-primary">Découvrir les formations</a>
                 <a href="#ateliers" class="btn-secondary">Nous contacter</a>
             </div>
         </div>
-            <div class="hero_image">
+            <div class="hero-image">
             <img src="images/im1.jpg" alt="accueil">
             </div>
         </div>
     </section>
 
+    <!-- ==================== FOOTER ==================== -->
     <footer id="Contact">
         <p>©  2025 CampusConnect - École de Développement Informatique</p>
         <p>Tous droits réservés | Mentions légales | Politique de confidentialité</p>
     </footer>
+
+    <script>
+        function toggleMenu() {
+            var navMenu = document.getElementById('navMenu');
+            var burger = document.querySelector('.burger-menu');
+            navMenu.classList.toggle('active');
+            burger.classList.toggle('active');
+        }
+        function closeMenu() {
+            var navMenu = document.getElementById('navMenu');
+            var burger = document.querySelector('.burger-menu');
+            navMenu.classList.remove('active');
+            burger.classList.remove('active');
+        }
+    </script>
 </body>
 </html>

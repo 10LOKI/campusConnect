@@ -21,6 +21,11 @@
             overflow-x: hidden;
         }
 
+        div
+        {
+        display: block;
+        unicode-bidi: isolate;
+        }
         /* ==================== NAVIGATION MODERNE ==================== */
    
         nav {
@@ -160,18 +165,20 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 4rem;
+            text-align: left;
             align-items: center;
             position: relative;
             z-index: 1;
+            unicode-bidi: isolate;
         }
 
         .hero-text h1 {
-            font-size: 4.5rem;
-            font-weight: 800;
-            color: var(--white);
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-            letter-spacing: -0.02em;
+    font-size: 4.5rem;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
         }
 
         .hero-text h1 .highlight {
@@ -182,10 +189,10 @@
         }
 
         .hero-text p {
-            font-size: 1.25rem;
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 2.5rem;
-            line-height: 1.8;
+font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 2.5rem;
+    line-height: 1.8;
         }
 
         .hero-buttons {
@@ -240,9 +247,9 @@
             width: 100%;
             height: auto;
             border-radius: 24px;
+            overflow: hidden;
             box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
         }
-
         /* ==================== FORMATIONS MODERNE ==================== */
    
         #formations {
